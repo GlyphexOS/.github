@@ -22,7 +22,7 @@ rather not be. There is no money to pay for reports.
 
 ## Which versions get fixes
 
-The newest one. Readers update themselves over Wi-Fi (*Settings › System update*).
+The newest one. Readers update themselves over Wi-Fi (*Settings › Updates*).
 
 ## What to expect from GlyphexOS
 
